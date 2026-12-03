@@ -81,6 +81,7 @@ def load_demo(queue):
         ("Filly", 3, "High fever"),
         ("Edus", 2, "Chest pain"),
         ("Gabe", 5, "Sore throat"),
+        ("Julius", 4, "Sore back"),
     ]
     for name, severity, complaint in demo:
         queue.add_patient(name, severity, complaint)
